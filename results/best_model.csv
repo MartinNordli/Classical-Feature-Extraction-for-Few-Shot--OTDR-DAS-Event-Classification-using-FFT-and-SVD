@@ -1,0 +1,2 @@
+feature_set,classifier,accuracy,macro_f1
+fft_svd,knn_k3,0.9617255919558871,0.9612859419696366
